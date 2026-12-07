@@ -820,11 +820,12 @@ ul[hidden]{display:none!important}
 .fonte{font-size:.8rem;opacity:.85;margin-top:14px}
 .fonte a{color:inherit}
 figure:has(> .cena2){position:relative}
-figure:has(> .cena2)::after{content:"Exemplo ilustrativo";display:block;width:max-content;margin:22px auto 0;font:700 .72rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:.04em;color:#EADDFF;background:#26004Fcc;padding:6px 12px;border-radius:999px;pointer-events:none}
 .cena2 .cap span{transition:opacity .3s ease,transform .3s ease}
 .cena2 .cap span.on{transition-delay:.3s}
 .cena2 .fc{flex-wrap:wrap;column-gap:8px;row-gap:2px}
 .cena2 .fc small{flex:0 1 auto;max-width:100%;white-space:normal;padding-left:8px;padding-right:8px;line-height:1.2}
+@media(min-width:900px){.drive .topo{max-width:none;display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,5vw,88px);align-items:end}.drive .topo p{margin-top:0}}
+.lg::after{content:"logo";display:inline-block;border:max(2px,.9cqw) solid currentColor;border-radius:999px;padding:2.4cqw 6cqw;text-transform:lowercase;letter-spacing:.02em}
 @media(min-width:769px) and (max-width:1200px){#sc1 .fcs .fc{padding-left:10px;padding-right:10px}}
 @media(max-width:400px){.cena2 .fc small{font-size:.66rem;padding-left:6px;padding-right:6px}}
 @media(max-width:520px){.hero .acoes{grid-template-columns:1fr!important}.hero .acoes .btn{font-size:.95rem;min-height:52px}}
@@ -931,7 +932,7 @@ figure:has(> .cena2)::after{content:"Exemplo ilustrativo";display:block;width:ma
 </div></section>
 
 <section class="fund" aria-labelledby="fn"><div class="w"><div class="cardf">
- <img loading="lazy" decoding="async" width="1344" height="1800" src="assets/img/pedro-henrique-1344.webp" srcset="assets/img/pedro-henrique-672.webp 672w, assets/img/pedro-henrique-1344.webp 1344w" sizes="(max-width: 768px) 92vw, 500px" alt="Pedro Henrique, fundador da 2P Assessoria">
+ <img loading="lazy" decoding="async" width="672" height="900" src="assets/img/img-17-b36ac88b56.webp" alt="Pedro Henrique, fundador da 2P Assessoria">
  <div><h3 id="fn">PEDRO HENRIQUE</h3><span class="tag">FOUNDER</span>
  <p>Começou no e-commerce em 2019, sem experiência nenhuma, e desde então constrói marcas, organiza processos e cria estratégias que fazem operações escalarem, com ferramentas B2C validadas em vários nichos pelo Brasil. É especialista em achar o gargalo antes que ele trave a operação. Hoje lidera a 2P Assessoria, que já estruturou mais de 40 times comerciais que faturam múltiplos 6 dígitos por mês.</p></div>
 </div></div></section>
@@ -1057,7 +1058,7 @@ function lazy(el,fn){if(!('IntersectionObserver' in window)){fn();return}var io=
 /* ---------- cena 0: seguir pessoas, não logos (iPhone X) ---------- */
 var s0=$('#sc0');var LP0=0,vr0=function(){return[1.22,.84,1][LP0%3]};function init0(){var A=window.ARTES||[],bg=function(i){return A[i]?'style="background-image:url('+A[i]+')"':''};
 var CM=[['Joana','isso explica tudo 👏'],['Rafa','quero isso na minha empresa!'],['Lia','salvei pra rever 🔥'],['Dudu','manda o link?']];
-s0.innerHTML='<p class="cap"><span>Perfil de marca: mais um logo no feed.</span><span>Perfil de empresário: atenção e confiança.</span><span>Confiança vira conversa e oportunidade de venda.</span></p>'+dv('p','<div class="stz">'+[0,1,2,3,4,5].map(function(i){return'<i '+bg(i)+'></i>'}).join('')+'</div><div class="fdz"><div class="pt"><div class="ph1"><b><u></u>marca</b><div class="lg">POST VIRAL COMUM</div><span>♡ 12 curtidas</span></div><div class="ph1"><b><u class="y"></u>empresário</b><div class="fo" '+bg(0)+'><em>AO VIVO</em><q>Aula grátis: como eu vendi uma empresa por 500Mi</q></div><span class="lk">♥ <strong>0</strong> curtidas</span></div></div></div><div class="cmts">'+CM.map(function(c){return'<div class="cm"><b>'+c[0]+'</b>'+c[1]+'</div>'}).join('')+'</div>')+
+s0.innerHTML='<p class="cap"><span>Perfil de marca: mais um logo no feed.</span><span>Perfil de empresário: atenção e confiança.</span><span>Confiança vira conversa e oportunidade de venda.</span></p>'+dv('p','<div class="stz">'+[0,1,2,3,4,5].map(function(i){return'<i '+bg(i)+'></i>'}).join('')+'</div><div class="fdz"><div class="pt"><div class="ph1"><b><u></u>marca</b><div class="lg"></div><span>♡ 12 curtidas</span></div><div class="ph1"><b><u class="y"></u>empresário</b><div class="fo" '+bg(0)+'><em>AO VIVO</em><q>Aula grátis: como eu vendi uma empresa por 500Mi</q></div><span class="lk">♥ <strong>0</strong> curtidas</span></div></div></div><div class="cmts">'+CM.map(function(c){return'<div class="cm"><b>'+c[0]+'</b>'+c[1]+'</div>'}).join('')+'</div>')+
 '<div class="fc fa h">'+SPK+'<small>Ao vivo agora</small><b>0</b></div><div class="fc fe h">'+SPK+'<small>Atenção no vídeo</small><b>0s</b><small class="vs">perfil de marca: 3s</small></div><div class="fc fd h">'+SPK+'<small>Mensagens no direct</small><b>+0</b></div><div class="fc fcc h">'+SPK+'<small>Oportunidades de venda</small><b>0</b><i><s></s></i></div>';
 var CP=$$('.cap span',s0),ST=$$('.stz i',s0),PT=$('.pt',s0),FO=$('.fo',s0),CMS=$$('.cm',s0),LK=$('.lk strong',s0),F0=['.fa','.fd','.fcc','.fe'].map(function(q){return $(q,s0)}),HL=$('.tl',s0),BL=$('.ph1 span',s0);
 function heart(){var h=document.createElement('s');h.className='ht';h.textContent=['♥','♥','🔥'][Math.floor(Math.random()*3)];h.style.left=(55+Math.random()*30)+'%';HL.appendChild(h);setTimeout(function(){h.remove()},1500)}
@@ -1138,7 +1139,7 @@ if(s2)lazy(s2,init2);
 /* hero: cards fixos (sem movimento por mouse/dedo) */
 /* ---------- botão de som ---------- */
 /* sem paralaxe: dispositivos e cards ficam parados na rolagem/toque */
-document.addEventListener('pointerdown',function(){if(!ac)boot();on=true;if(ac&&ac.state==='suspended')ac.resume()},{once:true});document.addEventListener('keydown',function(){if(!ac)boot();on=true;if(ac&&ac.state==='suspended')ac.resume()},{once:true});document.addEventListener('visibilitychange',function(){if(!ac)return;if(document.hidden)ac.suspend();else if(on)ac.resume()});
+document.addEventListener('visibilitychange',function(){if(!ac)return;if(document.hidden)ac.suspend();else if(on)ac.resume()});
 if(!RM)setInterval(pump,25);
 })();
 </script>
