@@ -820,7 +820,13 @@ ul[hidden]{display:none!important}
 .fonte{font-size:.8rem;opacity:.85;margin-top:14px}
 .fonte a{color:inherit}
 figure:has(> .cena2){position:relative}
-figure:has(> .cena2)::after{content:"Exemplo ilustrativo";position:absolute;left:50%;transform:translateX(-50%);bottom:clamp(10px,1.4vw,18px);font:700 .72rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:.04em;color:#EADDFF;background:#26004Fcc;padding:6px 12px;border-radius:999px;z-index:5;pointer-events:none}
+figure:has(> .cena2)::after{content:"Exemplo ilustrativo";display:block;width:max-content;margin:22px auto 0;font:700 .72rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:.04em;color:#EADDFF;background:#26004Fcc;padding:6px 12px;border-radius:999px;pointer-events:none}
+.cena2 .cap span{transition:opacity .3s ease,transform .3s ease}
+.cena2 .cap span.on{transition-delay:.3s}
+.cena2 .fc{flex-wrap:wrap;column-gap:8px;row-gap:2px}
+.cena2 .fc small{flex:0 1 auto;max-width:100%;white-space:normal;padding-left:8px;padding-right:8px;line-height:1.2}
+@media(min-width:769px) and (max-width:1200px){#sc1 .fcs .fc{padding-left:10px;padding-right:10px}}
+@media(max-width:400px){.cena2 .fc small{font-size:.66rem;padding-left:6px;padding-right:6px}}
 @media(max-width:520px){.hero .acoes{grid-template-columns:1fr!important}.hero .acoes .btn{font-size:.95rem;min-height:52px}}
 </style>
 </head>
@@ -925,7 +931,7 @@ figure:has(> .cena2)::after{content:"Exemplo ilustrativo";position:absolute;left
 </div></section>
 
 <section class="fund" aria-labelledby="fn"><div class="w"><div class="cardf">
- <img loading="lazy" decoding="async" width="672" height="900" src="assets/img/img-17-b36ac88b56.webp" alt="Pedro Henrique, fundador da 2P Assessoria">
+ <img loading="lazy" decoding="async" width="1344" height="1800" src="assets/img/pedro-henrique-1344.webp" srcset="assets/img/pedro-henrique-672.webp 672w, assets/img/pedro-henrique-1344.webp 1344w" sizes="(max-width: 768px) 92vw, 500px" alt="Pedro Henrique, fundador da 2P Assessoria">
  <div><h3 id="fn">PEDRO HENRIQUE</h3><span class="tag">FOUNDER</span>
  <p>Começou no e-commerce em 2019, sem experiência nenhuma, e desde então constrói marcas, organiza processos e cria estratégias que fazem operações escalarem, com ferramentas B2C validadas em vários nichos pelo Brasil. É especialista em achar o gargalo antes que ele trave a operação. Hoje lidera a 2P Assessoria, que já estruturou mais de 40 times comerciais que faturam múltiplos 6 dígitos por mês.</p></div>
 </div></div></section>
